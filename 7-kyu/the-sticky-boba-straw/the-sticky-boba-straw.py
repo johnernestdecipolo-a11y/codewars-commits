@@ -4,7 +4,6 @@ def boba_drunk(width, bobas):
     drank = 0
     
     for boba in bobas: 
-        
         if boba > straw:
             return drank
         straw -= 1
