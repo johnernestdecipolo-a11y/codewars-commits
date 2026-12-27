@@ -3,6 +3,7 @@ def monkey_count(n):
     num = 1
     
     
+    
     for i in range(n):
         count.append(num)
         num += 1
