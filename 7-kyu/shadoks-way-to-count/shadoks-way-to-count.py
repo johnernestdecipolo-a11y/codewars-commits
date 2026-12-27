@@ -9,6 +9,5 @@ def shadok(n:int) -> str:
     while n > 0:
         word.append(syllables[n % 4])
         n //= 4
-        
-        
+            
     return "".join(word[::-1])
